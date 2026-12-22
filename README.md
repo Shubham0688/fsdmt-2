@@ -36,3 +36,7 @@ npm start
 
 ## Author
 Shubham Upadhyay
+## Student Details
+
+**Name:** Shubham Upadhyay  
+**Roll Number:** 2500320101144
